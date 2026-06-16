@@ -1,0 +1,70 @@
+Python Notes : 
+
+
+To understand any thing we need to understand somethings 
+1. Why does it exist and 
+2. How it evolved 
+After these questions we got for technical description in this notes. we'll understand concepts with analogies and then dive into technical definition to get the nuances and understanding better. 
+
+
+
+What is programming Language : 
+We have computers hardware , chips ram etc. How can we communicate with that hardware (Store this data , show this data which is stored , run this calculation, run this algorithm do this work etc.) for doing that we have something called as programming language.
+
+But as we know computers can only understand binary language not print from for while then how to make computer understand the programming language 
+So her we have a Programming and we need to convert it into binary language we need a translator, This translator is northing but compilers and interprets
+Compilers : Read all given instructions if all is right then only start running (Translating)
+Interpreters: Read line by line and translate that line  
+
+
+
+Now we have chosen 1 language called Python 
+Why python why not java or JS
+Python is not equal to ML 
+We can do ML/AI in Java language as well 
+But we have lot of predefined libraires in python so we go with that instead of writing all datatypes, algos from scratch
+
+So Python is not the only language that support ML etc. It has lot of libraries to work without doing from scratch that's why we choose python.
+
+
+
+Now we know why we choose python now lets see is python Interpreted or Compiled or Both : 
+
+
+
+
+
+
+
+
+
+Now we'll start learning python as we have spend some time understanding why python we'll see how we write python code : 
+
+
+To understand a new language we need to know syntax of that lets say i say ( I'm in office)
+(I office in there). so is this correct even though both are languages thy have different syntax .
+
+But we have to learn something to speak language like tenses ,Genders ,Active & Passive voice etc. In the same way in any programming language we learn we need to  how it stores data Datatypes, variables, loops, conditional statements etc.
+
+
+
+Now We'll understand Variable : 
+as we some thing in RAM/Storage we need a reference to that to access that.
+Example : Name of the files is used to access file right ? 
+In same way we need a name to a space to access it so variable is a named space. 
+We have some rules to naming a variable : 
+Start only with number and String no symbols.
+
+
+
+
+Examples a simple quiz.
+
+Now datatype to store data we need to reserve a space and we need to store variable in that space (if int different space if char different space ) so how we do this in python as python loosely typed language : 
+
+How python handle the issue: 
+
+
+
+Type Conversation :
+In python if we take value using input() it is string by default so we need to convert it into out wanted type. We do this using type conversion 
